@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+pre_vh50-70/
+CPE_joint_detection_result/
+CPE_joint_localization_result/
+
+*.h5
+*.keras
+*.log
